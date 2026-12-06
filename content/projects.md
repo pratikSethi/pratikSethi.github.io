@@ -14,4 +14,5 @@ A collection of projects and learning repositories I maintain. Each links to its
 - **[System Design Learnings](https://pratiksethi.dev/system-design-learnings/)** — walkthroughs of system design concepts and projects.
 - **[MemoScribe](https://pratiksethi.dev/memoscribe/)** — a note-taking / transcription project.
 - **[Temporal Learnings](https://pratiksethi.dev/temporal-learnings/)** — learning Temporal durable execution by building a trip-booking saga.
+- **[TS2: Toy Storage Service](https://github.com/pratikSethi/toy-storage-service)** — a toy S3-like object store in Rust, C++, and Python, built to learn how storage systems work.
 
